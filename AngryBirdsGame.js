@@ -320,7 +320,7 @@ AngryBirds.Disclaimer.prototype = {
 		if (userLanguage.substring(0,2)=="es")
 			{
 			// ADDING A SPANISH ACCENT TO AN SPECIFIC WORD IN THE DISCLAIMER LINE 4
-			this.line4Accent = game.add.bitmapText(0, this.line4.position.y - 5, "ArialBlackWhite", "´", 20);
+			this.line4Accent = game.add.bitmapText(0, this.line4.position.y - 5, "ArialBlackWhite", "\xB4", 20);
 			this.line4Accent.height = 24;
 			this.line4Accent.position.x = this.line4.position.x + 190;
 			}
